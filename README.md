@@ -23,6 +23,7 @@ Open-source, decentralized, multi-tenant cloud platform in Rust – from a two-n
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://mupf-dev.github.io/maid-site/"><img src="https://mupf-dev.github.io/maid-site/assets/img/ui/start-dunkel.webp" alt="MAID start view"></a>
 <h4><a href="https://mupf-dev.github.io/maid-site/">🦉 MAID – my AI desktop</a></h4>
 White-label AI desktop for private infrastructure: sandboxed agents, central policies, audit without content, local models and your own branding.
 </td>
