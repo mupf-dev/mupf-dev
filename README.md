@@ -27,6 +27,7 @@ Open-source, decentralized, multi-tenant cloud platform in Rust – from a two-n
 White-label AI desktop for private infrastructure: sandboxed agents, central policies, audit without content, local models and your own branding.
 </td>
 <td width="50%" valign="top">
+<a href="https://mupf-dev.github.io/spechub-site/"><img src="https://mupf-dev.github.io/spechub-site/assets/img/ui/spec-dunkel.webp" alt="SpecHub spec view"></a>
 <h4><a href="https://github.com/mupf-dev/spechub">📐 SpecHub</a></h4>
 Self-hosted hub for spec-driven development: approved specs, decisions, plans and tasks as the binding source for humans and AI agents (REST + MCP).
 <br><br><a href="https://mupf-dev.github.io/spechub-site/">Project website →</a>
