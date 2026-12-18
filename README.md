@@ -36,6 +36,15 @@ Self-hosted hub for spec-driven development: approved specs, decisions, plans an
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://mupf-dev.github.io/ryouken-site/"><img src="https://mupf-dev.github.io/ryouken-site/assets/img/vorschau.png" alt="Ryōken attack path view"></a>
+<h4><a href="https://mupf-dev.github.io/ryouken-site/">🐕 Ryōken</a></h4>
+Self-hosted cloud security platform (CNAPP) in Rust: reads cloud environments read-only, builds a security graph of resources, identities, network and permissions, and prioritizes attack paths instead of listing findings.
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mupf-dev.github.io/Homemgmt/"><img src="https://mupf-dev.github.io/Homemgmt/img/haus-3d.webp" alt="homemgmt-ng 3D house"></a>
 <h4><a href="https://github.com/mupf-dev/Homemgmt">🏠 homemgmt-ng</a></h4>
 Plan your whole house in 3D – every compartment of every piece of furniture becomes a storage location. Home inventory, QR scan, shopping list, wall terminal and MCP server.
